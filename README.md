@@ -1,4 +1,6 @@
 # gen5w-preconditioning
+
+**설치 필요조건:** NEMESIS 1.17.3에서 동작 확인
 an app that gives you a manual preconditioning button in your IONIQ 5 or EV6.
 
 hold the TUNE knob, press **Start**, and Launchpad asks the car to start conditioning the battery. no navigation destination needed.
